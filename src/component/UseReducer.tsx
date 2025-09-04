@@ -22,7 +22,12 @@ type TAction = {
   payload: string;
 };
 
-const initialState = { name: "", email: "" };
+type TState = {
+  name: string;
+  email: string;
+};
+
+const initialState: TState = { name: "", email: "" };
 
 const reducer = (currentState: typeof initialState, action: TAction) => {
   switch (action.type) {
