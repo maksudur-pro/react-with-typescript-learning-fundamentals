@@ -1,7 +1,9 @@
 // import { useState } from "react";
 // import UseStateExample from "./pages/UseStateExample";
 
-import UseReducer from "./component/useReducer";
+import UseEffect from "./component/UseEffect";
+
+// import UseReducer from "./component/UseReducer";
 // import UseStateForm from "./component/UseStateForm";
 
 function App() {
@@ -11,7 +13,8 @@ function App() {
     <>
       {/* <UseStateExample counter={counter} setCounter={setCounter} /> */}
       {/* <UseStateForm /> */}
-      <UseReducer />
+      {/* <UseReducer /> */}
+      <UseEffect />
     </>
   );
 }
