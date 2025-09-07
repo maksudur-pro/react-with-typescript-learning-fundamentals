@@ -1,24 +1,15 @@
-// import { useState } from "react";
-// import UseStateExample from "./pages/UseStateExample";
-
-import UseRef from "./pages/UseRef";
-
-// import UseEffect from "./component/UseEffect";
-
-// import UseReducer from "./component/UseReducer";
-// import UseStateForm from "./component/UseStateForm";
+import { useContext } from "react";
+import { ThemeContext, type TThemeContext } from "./context/theme-context";
 
 function App() {
-  // const [counter, setCounter] = useState(0);
-
+  const { dark, setDark } = useContext(ThemeContext) as TThemeContext;
+  console.log(dark);
   return (
-    <>
-      {/* <UseStateExample counter={counter} setCounter={setCounter} /> */}
-      {/* <UseStateForm /> */}
-      {/* <UseReducer /> */}
-      {/* <UseEffect /> */}
-      <UseRef />
-    </>
+    <div className={`h-screen ${dark ? "bg-black" : "bg-white"}`}>
+      <button className="btn" onClick={() => setDark(!dark)}>
+        toggle
+      </button>
+    </div>
   );
 }
 
